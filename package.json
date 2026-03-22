@@ -1,0 +1,11 @@
+{
+  "name": "xps-distallation-system",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "lint": "echo lint pending",
+    "typecheck": "echo typecheck pending",
+    "build": "echo build pending",
+    "test": "echo test pending"
+  }
+}

@@ -11,6 +11,7 @@ Provide the governed distillation pipeline for the XPS ecosystem.
 - assign confidence and quality scores
 - produce packaged distillation outputs
 - publish downstream-ready artifacts
+- act as the strict truth and validation layer for the XPS platform
 
 ## Pipeline stages
 1. raw intake
@@ -21,6 +22,12 @@ Provide the governed distillation pipeline for the XPS ecosystem.
 6. enrich
 7. score quality
 8. package output
+
+## Benchmark doctrine
+- truth over convenience
+- provenance over assumption
+- validation before activation
+- fail loud on ambiguity
 
 ## Planned structure
 - `docs/`

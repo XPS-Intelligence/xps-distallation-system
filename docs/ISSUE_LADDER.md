@@ -17,3 +17,12 @@ Define package/export format for downstream consumers
 
 ## DISTILL-006
 Define scheduled jobs, CI validation, and release criteria
+
+## DISTILL-007
+Add triple-validation, freshness windows, and packaging contract enforcement
+
+## DISTILL-008
+Add dead-letter queue, validator regression tests, and audit trails
+
+## DISTILL-009
+Add contactability freshness windows and activation readiness gates
